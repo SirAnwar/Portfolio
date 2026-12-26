@@ -279,6 +279,10 @@ nav {
   border-bottom: 1px solid var(--border-green);
   padding: 1.2rem;
 }
+.project-shot {
+  width: 100%; height: 100%; object-fit: cover; object-position: top left;
+  border-radius: 8px; border: 1px solid var(--border-green);
+}
 .project-screen {
   width: 100%; height: 100%;
   background: rgba(255,255,255,0.04);
